@@ -1,0 +1,4 @@
+interface:
+  display_name: "KiCad 测试用例标准化"
+  short_description: "批量修复 KiCad 工程，验证重新批注与 F8，生成特征标注和产品需求文档"
+  default_prompt: "请使用 $kicad-case 按标准处理我提供的 KiCad 工程或目录。"
